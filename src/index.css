@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --color-blue: #2b5591;
+  --color-sage: #a8b05e;
+  --color-lilac: #cdc9f9;
+  --color-rust: #7c3831;
+  --color-cream: #f5f1ff;
+  --color-night: #0d1730;
+  --color-night-soft: #16254a;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(205, 201, 249, 0.2), transparent 34%),
+    radial-gradient(circle at top right, rgba(168, 176, 94, 0.18), transparent 28%),
+    linear-gradient(135deg, var(--color-night) 0%, var(--color-night-soft) 52%, #111b34 100%);
+  color: var(--color-cream);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.board-scroll {
+  align-items: stretch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(205, 201, 249, 0.5) transparent;
+}
+
+.board-scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+.board-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.board-scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(205, 201, 249, 0.32);
+}
